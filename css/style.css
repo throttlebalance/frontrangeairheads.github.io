@@ -802,6 +802,50 @@ footer {
 
 }
 
+/* ============================================================
+   WEBSITE UNDER CONSTRUCTION BANNER
+   ============================================================ */
+
+.construction-banner {
+
+    background: #ede3cc;
+    color: var(--color-brass);
+
+    border: 1px solid #c5ae80;
+    border-radius: 4px;
+
+    text-align: center;
+
+    margin: 14px 0;
+    padding: 12px 20px;
+
+}
+
+
+/* Banner Heading */
+
+.construction-banner strong {
+
+    display: block;
+
+    font-size: 12px;
+    font-weight: bold;
+
+    letter-spacing: 1.5px;
+
+}
+
+
+/* Banner Description */
+
+.construction-banner p {
+
+    font-size: 13px;
+    line-height: 1.5;
+
+    margin: 5px 0 0;
+
+}
 
 /* ============================================================
    23 — RESPONSIVE MOBILE LAYOUT
