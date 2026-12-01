@@ -1,2 +1,2 @@
 # frontrangeairheads.github.io
-Front Range Airheads - BMW Motorcycle Services
+Front Range Airheads - BMW Motorcycle Journal
